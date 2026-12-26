@@ -76,9 +76,9 @@ h1.title{font-size:clamp(32px,4.2vw,52px);letter-spacing:-.02em}
 .meta dd{color:var(--slate)}
 .prose{max-width:68ch}
 .prose h2{font-size:26px;margin-bottom:12px}
-.prose p+p,.prose ul+p,.prose p+ul{margin-top:1em}
-.prose ul{padding-left:1.2em}
-.prose li+li{margin-top:.35em}
+:is(.prose,.lede) :is(p+p,ul+p,p+ul){margin-top:1em}
+:is(.prose,.lede) ul{padding-left:1.2em}
+:is(.prose,.lede) li+li{margin-top:.35em}
 .block{margin-top:clamp(32px,4vw,52px)}
 .photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
 .photos.one{grid-template-columns:minmax(0,1fr)}
