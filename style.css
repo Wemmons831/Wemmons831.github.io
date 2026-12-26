@@ -37,7 +37,9 @@ h1,h2,h3{line-height:1.12;font-weight:700;text-wrap:balance;letter-spacing:-.01e
 .panel nav a:hover{color:var(--muted-teal)}
 .contact{margin-top:auto;font-size:15px;display:flex;flex-direction:column}
 .contact a{padding:7px 0;text-underline-offset:3px;text-decoration-color:var(--deep-teal)}
-.contact a:hover{color:#fff}
+.contact a:hover,.show-email:hover{color:#fff}
+.show-email{font:inherit;color:inherit;background:none;border:0;padding:7px 0;text-align:left;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--deep-teal);cursor:pointer}
+.show-email[hidden]{display:none}
 
 .banner{height:min(64vh,680px);background:var(--slate)}
 .home .banner.shaped{height:auto;max-height:none;aspect-ratio:var(--a)}
@@ -117,7 +119,7 @@ div.blank{display:flex;align-items:center;justify-content:center;text-align:cent
 @media (max-width:900px){
   .layout{display:block}
   .layout.home{display:flex;flex-direction:column}
-  .home .banner{order:-1;height:auto;aspect-ratio:4/3;max-height:60vh;flex:none}
+  .home .banner{display:none}
   .panel-in{position:static;height:auto;padding:26px var(--pad) 24px;gap:16px}
   .who{display:flex;align-items:center;gap:18px}
   .portrait,.portrait.blank{width:88px;height:88px;flex:none}
@@ -126,7 +128,7 @@ div.blank{display:flex;align-items:center;justify-content:center;text-align:cent
   .panel nav{flex-direction:row;gap:0 28px;border-top:1px solid #4a5d63}
   .panel nav a,.panel nav a:last-child{border:0;padding:12px 0 4px}
   .contact{margin-top:0;flex-direction:row;flex-wrap:wrap;gap:0 24px}
-  .contact a{padding:10px 0}
+  .contact a,.show-email{padding:10px 0}
   .project .portrait,.project .intro,.project .headline,.project .contact{display:none}
   .project .panel-in{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-block:12px;gap:0 24px}
   .project .name{font-size:20px}
